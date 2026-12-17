@@ -11,9 +11,9 @@
 | 内存 | 尚未测得可靠的最低内存要求。模型文件体积不能代表运行时峰值 |
 | 存储 | 12 个必需模型文件合计约 611 MiB。开发工具、依赖、构建产物、下载缓存及可选音色另计 |
 | 工具 | [Python 3.11](https://www.python.org/downloads/macos/)、[Xcode](https://developer.apple.com/xcode/)、[Flutter](https://docs.flutter.dev/install)、[CocoaPods](https://guides.cocoapods.org/using/getting-started.html)。本项目验证使用 Flutter 3.44.8 |
-| 权限 | 私有仓库需有读取权限。声纹注册及日常监听需要麦克风。部分电脑操作需要单独的 macOS 权限 |
+| 权限 | 声纹注册及日常监听需要麦克风。部分电脑操作需要单独的 macOS 权限 |
 
-1. 从仓库下载源码并解压，或按[首页](../README.md)克隆。使用新目录，避免覆盖既有安装。打开终端，输入 `cd` 加空格，将源码文件夹拖入终端，按回车。执行 `ls` 应能看到 `setup.sh`。
+1. 按[首页步骤](../README.md#第一次使用)下载并放好文件夹。在访达按 Shift + Command + H 可打开个人主文件夹。打开终端，运行 `cd "$HOME/JarvisCommunity"` 进入已放好的文件夹，再运行 `ls` 确认能看到 `setup.sh`。如果使用其他位置，输入 `cd` 加一个空格，把源码文件夹拖入终端后按回车。拖入终端只会填入路径，不会移动文件。
 2. 运行 `./setup.sh --check`。它只检查基础工具，不安装、录音或验证云端账号。若缺少工具，补齐后重新打开终端并复查。
 3. 阅读[模型清单](../THIRD_PARTY_NOTICES.md)和[隐私说明](../PRIVACY.md)，再运行 `./setup.sh`。脚本在项目内创建 Python 环境并构建唤醒窗口。构建失败会在录入前停止。
 4. 选择称呼、问答服务和音色。使用 Codex 时先安装 CLI 并执行 `codex login`。另两种服务使用自己的 API 密钥，仅在钥匙串提示中输入。初次体验建议选系统语音。导入 Piper 需提供可信且有权使用的 `.onnx` 和同名 `.onnx.json`。

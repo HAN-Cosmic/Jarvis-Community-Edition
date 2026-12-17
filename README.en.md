@@ -12,16 +12,42 @@ Say **Hey Jarvis** to ask a question, open a supported app, control playback or 
 
 ## Quick start
 
-You need macOS, Python 3.11, full Xcode, Flutter and CocoaPods. Quit other versions first. If the destination already exists, see [installation options](docs/INSTALL.md#english).
+Quit other versions of Jarvis. You need macOS, Python 3.11, full Xcode, Flutter and CocoaPods. See the [installation guide](docs/INSTALL.md#english) for details.
 
-Choose **Code → Download ZIP** in this repository. Extract the folder containing setup.sh, rename it JarvisCommunity and move it into your home directory. Do not merge it with an existing installation.
+### 1. Move the folder in Finder
+
+1. Select **Code → Download ZIP**. In Downloads, double-click the ZIP to extract it.
+2. Find the folder that directly contains `setup.sh`. Rename that folder to `JarvisCommunity`.
+3. In Finder, press **Command + N** to open a second window, then **Shift + Command + H** to open your home folder.
+4. Drag `JarvisCommunity` from the first window into the second, alongside Downloads. If the folder already exists, stop to avoid merging or overwriting an installation.
+
+### 2. Check your tools in Terminal
+
+Press **Command + Space**, search for Terminal and open it. Paste this line and press Return.
 
 ```bash
-cd "$HOME/JarvisCommunity"
-./setup.sh --check
+cd "$HOME/JarvisCommunity" && ./setup.sh --check
 ```
 
-After the check passes, run `./setup.sh`. It builds the overlay before asking for preferences. Model downloads, optional Piper installation and voice enrollment have separate prompts. When setup finishes, run `./scripts/start.sh`.
+`$HOME` means your home folder. The `cd` command changes Terminal’s working directory. **It does not move files.** The check runs only if that directory exists. It installs nothing and does not record audio.
+
+If you see `No such file or directory`, check the folder name and make sure `setup.sh` is directly inside it. If you see `缺失或不可用`, install the missing tools and repeat the check.
+
+### 3. Install and start
+
+When you see `基础环境检查完成`, run the following in the same Terminal window. The Chinese setup wizard asks for a name, provider and voice. Try the system voice first. Model downloads and voice enrollment require separate consent.
+
+```bash
+./setup.sh
+```
+
+When you see `准备完成`, run the following and leave Terminal open.
+
+```bash
+./scripts/start.sh
+```
+
+### 4. Try a conversation
 
 1. Say “Hey Jarvis” and wait for the acknowledgment.
 2. Ask “Can you hear me?” for a local reply.

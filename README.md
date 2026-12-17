@@ -12,16 +12,44 @@
 
 ## 第一次使用
 
-需要 Mac、Python 3.11、完整 Xcode、Flutter 和 CocoaPods。请先退出其他版本。以下命令使用控制中心默认查找的目录，若该目录已存在，请先看[安装说明](docs/INSTALL.md)。
+请先退出其他版本的 Jarvis。你需要一台 Mac，并安装 Python 3.11、完整的 Xcode、Flutter 和 CocoaPods。工具下载链接见[安装说明](docs/INSTALL.md)。
 
-在本仓库选择 **Code → Download ZIP**。解压后将包含 setup.sh 的文件夹命名为 JarvisCommunity，移到个人主目录。不要合并或覆盖已有目录。
+### 1. 在访达里放好文件夹
+
+1. 在本页点击 **Code → Download ZIP**。打开访达的「下载」文件夹，双击 ZIP 文件解压。
+2. 打开解压后的文件夹，确认能直接看到 `setup.sh`。返回上一层，把**整个文件夹**重命名为 `JarvisCommunity`。
+3. 在访达按 **⌘ Command + N** 新开一个窗口，再按 **⇧ Shift + ⌘ Command + H** 打开你的个人主文件夹。这里通常能看到「桌面」「文稿」「下载」。
+4. 把 `JarvisCommunity` 从第一个窗口拖到第二个窗口的空白处，让它和「下载」并排。若已有同名文件夹，请先停下，避免覆盖或合并旧安装。
+
+### 2. 打开终端，检查环境
+
+按 **⌘ Command + 空格**，搜索「终端」并打开。复制下面这行命令，粘贴后按回车。
 
 ```bash
-cd "$HOME/JarvisCommunity"
-./setup.sh --check
+cd "$HOME/JarvisCommunity" && ./setup.sh --check
 ```
 
-检查通过后运行 `./setup.sh`。安装程序会构建唤醒窗口，再引导你选择服务、称呼和英文音色。模型下载、可选音色依赖和首次录入声纹会分别征求同意。安装成功后运行 `./scripts/start.sh`。
+`$HOME` 代表刚才打开的个人主文件夹。`cd` 只让终端进入指定文件夹，**不会移动文件**。进入成功后才会检查环境，这一步不会安装或录音。
+
+- 看到「基础环境检查完成」就可以继续。
+- 看到 `No such file or directory`，请检查文件夹名称和位置，确认打开 `JarvisCommunity` 就能看到 `setup.sh`。
+- 看到「缺失或不可用」，请按[安装说明](docs/INSTALL.md)补齐工具，再重新运行上面的命令。
+
+### 3. 安装并启动
+
+在同一个终端窗口运行下面的命令，按提示选择称呼、问答服务和音色。首次使用建议选系统语音。下载模型和录入声纹前，安装程序会分别征求同意。
+
+```bash
+./setup.sh
+```
+
+看到「准备完成」后，在同一窗口运行下面的命令。使用时保持终端打开。
+
+```bash
+./scripts/start.sh
+```
+
+### 4. 试着唤醒 Jarvis
 
 | 可以这样说 | 会发生什么 |
 | --- | --- |
