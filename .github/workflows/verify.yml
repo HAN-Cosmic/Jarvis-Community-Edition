@@ -1,0 +1,59 @@
+name: Verify community build
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  core:
+    runs-on: macos-15
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.11"
+      - name: Check shell scripts and executable modes
+        run: |
+          for script in setup.sh scripts/*.sh; do
+            test -x "$script"
+            bash -n "$script"
+          done
+      - name: Install Python dependencies
+        run: python -m pip install -r requirements.txt 'pytest>=9,<10'
+      - name: Run offline tests
+        run: |
+          python -m compileall -q src scripts tests
+          python -m pytest -q
+  desktop:
+    runs-on: macos-15
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2
+        with:
+          flutter-version: "3.44.8"
+          channel: stable
+      - name: Test and build both macOS apps
+        run: |
+          for app in assistant_overlay control_center; do
+            (
+              cd "$app"
+              flutter pub get
+              flutter analyze --no-fatal-infos
+              flutter test
+              flutter build macos --release
+            )
+          done

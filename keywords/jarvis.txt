@@ -1,0 +1,21 @@
+HH EY1 JH AA1 R V AH0 S :3.0 #0.02 @Hey_Jarvis
+HH EY1 JH AA1 R V IH0 S :2.0 #0.02 @Hey_Jarvis
+HH EY1 JH AA1 R V IH1 S :2.0 #0.02 @Hey_Jarvis
+HH EY1 JH AA1 R W IH0 S :2.0 #0.02 @Hey_Jarvis
+HH EY1 JH AA1 V IH0 S :2.0 #0.02 @Hey_Jarvis
+HH EY1 JH AA1 R V AH0 Z :2.0 #0.02 @Hey_Jarvis
+HH AY1 JH AA1 R V AH0 S :1.5 #0.10 @Hi_Jarvis
+HH AY1 JH AA1 R V IH0 S :1.0 #0.10 @Hi_Jarvis
+HH AY1 JH AA1 R V IH1 S :1.0 #0.10 @Hi_Jarvis
+HH AY1 JH AA1 R W IH0 S :1.0 #0.10 @Hi_Jarvis
+HH AY1 JH AA1 V IH0 S :1.0 #0.10 @Hi_Jarvis
+HH AY1 JH AA1 R V AH0 Z :1.0 #0.10 @Hi_Jarvis
+h āi j iǎ w éi s ī :2.0 #0.05 @Hi_Jarvis
+h ǎi j iǎ w éi s ī :2.0 #0.05 @Hi_Jarvis
+h ēi j iǎ w éi s ī :2.0 #0.05 @Hey_Jarvis
+HH EY1 JH AA1 V AH0 S :3.0 #0.02 @Hey_Jarvis
+HH EY1 JH AA1 V IH1 S :2.0 #0.02 @Hey_Jarvis
+HH EY1 JH AA1 V AH0 Z :2.0 #0.02 @Hey_Jarvis
+HH AY1 JH AA1 V AH0 S :1.5 #0.10 @Hi_Jarvis
+HH AY1 JH AA1 V IH1 S :1.0 #0.10 @Hi_Jarvis
+HH AY1 JH AA1 V AH0 Z :1.0 #0.10 @Hi_Jarvis

@@ -1,0 +1,50 @@
+{
+  "sherpa-onnx-kws-zipformer-zh-en-3M-2025-12-20/tokens.txt": [
+    1928,
+    "2d3f32311f9b692b964da3c90e830258d3e78e013cb0c992dbfb15cd5a1a71b0"
+  ],
+  "sherpa-onnx-kws-zipformer-zh-en-3M-2025-12-20/encoder-epoch-13-avg-2-chunk-16-left-64.onnx": [
+    11976272,
+    "540ff509ed89bd22afe04bf7049a54bb1c95c6d8a18742ea9691910cdb5f859e"
+  ],
+  "sherpa-onnx-kws-zipformer-zh-en-3M-2025-12-20/decoder-epoch-13-avg-2-chunk-16-left-64.onnx": [
+    759829,
+    "63a22dd60f40fff082ac3e09afa507f6787da36df76ded2fbe145fa233e22c21"
+  ],
+  "sherpa-onnx-kws-zipformer-zh-en-3M-2025-12-20/joiner-epoch-13-avg-2-chunk-16-left-64.onnx": [
+    338154,
+    "76f7a24ed0c08633af14b2ee377f747af880d3b65eeba2cd3f31f3380fb73e8d"
+  ],
+  "sherpa-onnx-streaming-zipformer-bilingual-zh-en-2023-02-20/tokens.txt": [
+    56317,
+    "a8e0e4ec53810e433789b54a5c0134a7eaa2ffca595a6334d54c00da858841d3"
+  ],
+  "sherpa-onnx-streaming-zipformer-bilingual-zh-en-2023-02-20/encoder-epoch-99-avg-1.onnx": [
+    330083505,
+    "709f0ed53a734b7942f170127e7547b566cb29c4afc5e67719f314c3d63ccb10"
+  ],
+  "sherpa-onnx-streaming-zipformer-bilingual-zh-en-2023-02-20/decoder-epoch-99-avg-1.onnx": [
+    13876452,
+    "2e3b5ec371f8899ee6acd829fd753ba45772df57a91bdf37cde3136354e7db7d"
+  ],
+  "sherpa-onnx-streaming-zipformer-bilingual-zh-en-2023-02-20/joiner-epoch-99-avg-1.onnx": [
+    12833618,
+    "5f2adc585dd1bec6421c8bb8660d2a73fc8b9ceb24491ef51399ba2a2f0fc31b"
+  ],
+  "silero_vad.onnx": [
+    2313101,
+    "6b99cbfd39246b6706f98ec13c7c50c6b299181f2474fa05cbc8046acc274396"
+  ],
+  "sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17/model.int8.onnx": [
+    239233841,
+    "c71f0ce00bec95b07744e116345e33d8cbbe08cef896382cf907bf4b51a2cd51"
+  ],
+  "sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17/tokens.txt": [
+    315894,
+    "f449eb28dc567533d7fa59be34e2abca8784f771850c78a47fb731a31429a1dc"
+  ],
+  "3dspeaker_speech_campplus_sv_zh-cn_16k-common.onnx": [
+    28281139,
+    "e6af4d4c444f3dab01d991bb9b7d5af98eb979e329f6c8880a19d5553561ed25"
+  ]
+}
